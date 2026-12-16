@@ -1,11 +1,8 @@
-M. Talha Umar (2023-CH-253)
-Zaem Ashraf   (2023-CH-265)
-
 # MP Decomposer Tube Corrosion Predictor
 
 Predicts Fe (ppm) at the bottom of a urea plant MP Decomposer as a corrosion indicator.
 
-**Group members:** Name (Reg. No.), Name (Reg. No.)
+**Group members:** M. Talha Umar (2023-CH-253), Zaem Ashraf (2023-CH-265)
 
 ## Problem
 SS 316L tubes corrode when passivation fails. Regression on temperature, passivation air, load, condensate temperature and Cr/Ni/Mo.
